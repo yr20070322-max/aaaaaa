@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handsome Boy's Portfolio | Optoelectronics Student at SZTU</title>
+    <style>
+        :root {
+            --primary-color: #0070f3;
+            --bg-color: #0a0a0a;
+            --text-color: #ededed;
+            --secondary-bg: #1a1a1a;
+            --nav-bg: rgba(10, 10, 10, 0.8);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navbar Styles */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: var(--nav-bg);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid #333;
+        }
+
+        .nav-container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            font-weight: bold;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 1.2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .nav-links a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 6rem 2rem 2rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 0;
+            background: linear-gradient(135deg, #0070f3 0%, #00d4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #888;
+            -webkit-text-fill-color: initial;
+        }
+
+        section {
+            margin-bottom: 5rem;
+            padding: 2.5rem;
+            background-color: var(--secondary-bg);
+            border-radius: 12px;
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+            box-shadow: 0 10px 30px rgba(0, 112, 243, 0.1);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #333;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 5px;
+            color: #ccc;
+        }
+
+        .project-list {
+            list-style: none;
+        }
+
+        .project-item {
+            margin-bottom: 1.5rem;
+            padding-left: 1rem;
+            border-left: 2px solid var(--primary-color);
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            transition: opacity 0.3s;
+        }
+
+        .btn:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 4rem 2rem 2rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-in {
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        #laser-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            opacity: 0.2;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="laser-canvas"></canvas>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">Handsome.Home</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container animate-in">
+        <header id="home">
+            <h1>Handsome Boy</h1>
+            <p class="subtitle">Shenzhen Technology University · Optoelectronic Engineering · Freshman</p>
+            <a href="#projects" class="btn">Explore My Work</a>
+        </header>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I'm "Handsome Boy", currently exploring the fascinating intersection of optics and electronics at SZTU. Beyond the lasers and lenses in the laboratory, I am deeply passionate about programming and emerging web technologies.</p>
+            <p style="margin-top: 10px;">As a freshman, my goal is to bridge the gap between optoelectronic science and AI to build innovative solutions.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skill Tree</h2>
+            <div>
+                <span class="badge">Optical Design</span>
+                <span class="badge">Python</span>
+                <span class="badge">Full-stack Basics</span>
+                <span class="badge">AI Workflows</span>
+                <span class="badge">Physical Experiments</span>
+                <span class="badge">Cloudflare Deployment</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Ongoing Projects</h2>
+            <ul class="project-list">
+                <li class="project-item">
+                    <strong>Interactive Portfolio Site</strong>
+                    <p>The multi-section site you are browsing right now, featuring smooth navigation and global deployment via Cloudflare Pages.</p>
+                    <a href="https://aaaaa-a1j.pages.dev" target="_blank" class="btn" style="padding: 5px 12px; font-size: 0.8rem;">Visit Live Site</a>
+                </li>
+                <li class="project-item">
+                    <strong>Experimental Data Automation</strong>
+                    <p>An early-stage initiative using Python to automate the logging and analysis of laboratory data.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>Interested in collaborating on optoelectronics or tech projects?</p>
+            <div style="margin-top: 1rem;">
+                <p>📧 Email: handsome-boy@example.com (Example)</p>
+                <p>📍 Location: Shenzhen Technology University (SZTU)</p>
+                <a href="javascript:alert('WeChat ID: handsome_sztu (Example)')" class="btn">Get WeChat ID</a>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Handsome Boy | Powered by Niuma AI (Newmax)</p>
+        </footer>
+    </div>
+
+    <script>
+        const canvas = document.getElementById('laser-canvas');
+        const ctx = canvas.getContext('2d');
+
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        window.addEventListener('resize', resize);
+        resize();
+
+        const particles = [];
+        for (let i = 0; i < 50; i++) {
+            particles.push({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                size: Math.random() * 2 + 1,
+                speedX: Math.random() * 1 - 0.5,
+                speedY: Math.random() * 1 - 0.5
+            });
+        }
+
+        function draw() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = '#0070f3';
+
+            particles.forEach(p => {
+                p.x += p.speedX;
+                p.y += p.speedY;
+
+                if (p.x < 0 || p.x > canvas.width) p.speedX *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.speedY *= -1;
+
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fill();
+            });
+            requestAnimationFrame(draw);
+        }
+        draw();
+    </script>
+</body>
+</html>
